@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07111b">
+  <meta name="description" content="Play Lightkeeper, a three-chapter stealth adventure by Shirsha Mitra. Use your light to freeze drones and restore the city's beacons.">
+  <title>Lightkeeper: The Last Beacon · Shirsha Arcade</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header><a class="back" href="../../index.html">← Back to the arcade</a><span class="edition">BROWSER EDITION</span></header>
+  <section class="heading"><div><p class="eyebrow">A little light. A city worth saving.</p><h1>LIGHTKEEPER<span>The Last Beacon</span></h1></div><button id="help" class="quiet">How to play</button></section>
+  <section class="dashboard" aria-label="Mission status">
+    <div><small>CHAPTER</small><strong id="chapter">01 / Station Courtyard</strong></div>
+    <div><small>CORES</small><strong id="cores">0 / 3</strong></div>
+    <div><small>HULL</small><strong id="hull">● ● ●</strong></div>
+    <div class="battery"><small>LIGHT BATTERY <span id="battery-text">100%</span></small><progress id="battery" max="100" value="100">100%</progress></div>
+    <div><small>TIME</small><strong id="time">90s</strong></div><div><small>SCORE</small><strong id="score">0</strong></div>
+  </section>
+  <section class="stage" aria-label="Lightkeeper game">
+    <canvas id="game" width="896" height="616" tabindex="0" aria-label="Game map. Use arrows or WASD to move, hold Space for light, E at the beacon. Touch controls are below.">Your browser needs Canvas support to play this game.</canvas>
+    <div class="message" id="message" aria-live="polite">Recover three gold cores. Your light freezes nearby drones.</div>
+    <div class="overlay" id="overlay">
+      <div class="overlay-content"><p class="eyebrow" id="overlay-kicker">AN ORIGINAL ADVENTURE BY SHIRSHA MITRA</p><h2 id="overlay-title">Bring the city<br>back to light.</h2><p id="overlay-copy">Recover three gold cores, avoid the red patrols, and restore each beacon. Your battery is small. Your light is powerful.</p><div id="overlay-extra"></div><div class="actions"><button id="primary">Begin adventure</button><button id="secondary" class="quiet">Field guide</button></div></div>
+    </div>
+  </section>
+  <div class="toolbar"><p><kbd>WASD</kbd> move <kbd>SPACE</kbd> hold light <kbd>E</kbd> beacon <kbd>P</kbd> pause <kbd>R</kbd> retry</p><div><button id="hints" class="quiet" aria-pressed="true">Hints on</button><button id="pause" class="quiet">Pause</button></div></div>
+  <section class="touch-controls" aria-label="Touch controls"><div class="dpad"><button data-hold="up" class="up" aria-label="Move up">▲</button><button data-hold="left" class="left" aria-label="Move left">◀</button><button data-hold="down" class="down" aria-label="Move down">▼</button><button data-hold="right" class="right" aria-label="Move right">▶</button></div><div class="touch-actions"><button data-hold="light">Hold light</button><button id="activate">Activate beacon</button></div></section>
+  <p class="tip"><span class="gold">◆</span> Gold cores open the beacon. <span class="cyan">ϟ</span> Blue pads refill your battery. Frozen cyan drones are safe to pass.</p>
+  <footer><span>Designed by Shirsha Mitra.</span><span>Browser adaptation of the Python/Pygame Zero final project. Code-native browser artwork.</span></footer>
+</main>
+<script src="game.js"></script>
+</body></html>

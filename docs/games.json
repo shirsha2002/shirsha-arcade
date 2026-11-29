@@ -1,0 +1,87 @@
+[
+  {
+    "slug": "lightkeeper",
+    "title": "Lightkeeper: The Last Beacon",
+    "genre": "Stealth / puzzle",
+    "language": "Python",
+    "browser": true,
+    "tag": "FINAL PROJECT",
+    "description": "Carry a little light into a city gone dark. Freeze patrol drones, recover energy cores, and restore three beacons.",
+    "controls": "WASD / arrows move · Hold Space for light · E activates the beacon"
+  },
+  {
+    "slug": "skyline-strike",
+    "title": "Skyline Strike",
+    "genre": "Shoot ’em up",
+    "language": "C++",
+    "browser": true,
+    "tag": "ARCADE",
+    "description": "Thread through enemy fire, clear incoming waves, and take on the boss above the skyline.",
+    "controls": "Mouse / arrows move · Space shoots"
+  },
+  {
+    "slug": "prism-breaker",
+    "title": "Prism Breaker",
+    "genre": "Brick breaker",
+    "language": "C++",
+    "browser": true,
+    "tag": "CLASSIC",
+    "description": "Find your angle. Keep the ball alive and break through a field of colorful bricks.",
+    "controls": "Mouse / arrows move the paddle · Space launches"
+  },
+  {
+    "slug": "deep-descent",
+    "title": "Deep Descent",
+    "genre": "Survival platformer",
+    "language": "C++",
+    "browser": true,
+    "tag": "SURVIVAL",
+    "description": "The platforms keep rising. Move, jump, and pick your landing on a journey down one hundred levels.",
+    "controls": "A / D or arrows move · Space jumps"
+  },
+  {
+    "slug": "ember-maze",
+    "title": "Ember Maze",
+    "genre": "Bomb maze",
+    "language": "C++",
+    "browser": false,
+    "tag": "DESKTOP",
+    "description": "Plan the blast, find an escape, and turn a dangerous maze into a chain reaction."
+  },
+  {
+    "slug": "iron-front",
+    "title": "Iron Front",
+    "genre": "Tank tactics",
+    "language": "C++",
+    "browser": false,
+    "tag": "DESKTOP",
+    "description": "Armor, obstacles, and line of sight. Lead a tank through a hostile battlefield."
+  },
+  {
+    "slug": "bubble-bump",
+    "title": "Bubble Bump",
+    "genre": "Physics playground",
+    "language": "C++",
+    "browser": false,
+    "tag": "DESKTOP",
+    "description": "A colorful collision laboratory. Explore momentum and elastic collisions with bubbles of different masses."
+  },
+  {
+    "slug": "balloon-burst",
+    "title": "Balloon Burst",
+    "genre": "Aim trainer",
+    "language": "C++",
+    "browser": false,
+    "tag": "DESKTOP",
+    "description": "A bright shooting gallery built around aim, timing, and a satisfying pop."
+  },
+  {
+    "slug": "precision-pulse",
+    "title": "Precision Pulse",
+    "genre": "Moving-target challenge",
+    "language": "C++",
+    "browser": false,
+    "tag": "DESKTOP",
+    "description": "Track the target, time the shot, and test your accuracy against a moving mark."
+  }
+]

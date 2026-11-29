@@ -1,0 +1,12 @@
+build/
+build-*/
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.env
+.env.*
+*.log
+*.settings
+.DS_Store
+Thumbs.db

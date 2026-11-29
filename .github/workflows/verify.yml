@@ -1,0 +1,28 @@
+name: Verify games
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  browser-and-python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: node tests/classics.cjs && node tests/lightkeeper.cjs
+      - run: python native/lightkeeper/lightkeeper.py --self-test
+  cpp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install SFML build dependencies
+        run: sudo apt-get update && sudo apt-get install -y libxrandr-dev libxcursor-dev libxi-dev libudev-dev libfreetype-dev libflac-dev libvorbis-dev libgl1-mesa-dev libegl1-mesa-dev libopenal-dev xvfb
+      - run: cmake -S . -B build -DARCADE_FETCH_SFML=ON -DCMAKE_BUILD_TYPE=Release
+      - run: cmake --build build --parallel 2
+      - run: xvfb-run -a ctest --test-dir build --output-on-failure
+        env:
+          ALSOFT_DRIVERS: 'null'

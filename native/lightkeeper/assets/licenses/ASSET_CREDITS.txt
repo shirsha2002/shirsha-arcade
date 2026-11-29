@@ -1,0 +1,25 @@
+LIGHTKEEPER ASSET SOURCES / retrieved 2026-11-26
+
+1. PNG art: Topdown Shooter, by Kenney (Kenney Vleugels).
+License: Creative Commons Zero (CC0 1.0 Universal).
+Original author page: https://kenney.nl/assets/top-down-shooter
+Author-uploaded distribution: https://opengameart.org/content/topdown-shooter
+Downloaded pack: https://opengameart.org/sites/default/files/topdown-shooter.zip
+Pack License.txt is included in assets/kenney.
+Role: robot PNG animation poses, floor/wall/furniture tiles, map reference.
+Credit appreciated: Kenney.nl. No attribution required by CC0.
+
+2. Music: Space Arp, by Centurion_of_war.
+License: CC0 1.0 Universal, as listed by the uploader.
+Source: https://opengameart.org/content/space-arp
+menu_space_arp.ogg is the original space_arp_0.ogg.
+gameplay_space_arp.ogg is the original space_arp_faster_0.ogg.
+Downloads:
+https://opengameart.org/sites/default/files/space_arp_0.ogg
+https://opengameart.org/sites/default/files/space_arp_faster_0.ogg
+Role: calm menu and faster gameplay candidates. Files are unmodified.
+
+CC0 dedication: https://creativecommons.org/publicdomain/zero/1.0/
+CC0 assets may be copied, adapted and used in commercial and noncommercial projects without permission. Retain this provenance record; it does not claim that we authored the downloaded assets or that every online upload is independently rights-audited.
+
+3. Concept illustration: generated with the built-in OpenAI image-generation tool for this project. Robot PNG supplied as a visual reference. This is concept art, not a gameplay screenshot. It is separate from the downloaded CC0 collection and is not represented here as a CC0/public-domain download. See concept_art_prompt.txt for the generation prompt.

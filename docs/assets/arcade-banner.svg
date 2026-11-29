@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="420" viewBox="0 0 1440 420" role="img" aria-label="Shirsha Arcade — small worlds, big play">
+<defs><linearGradient id="g"><stop stop-color="#071b23"/><stop offset="1" stop-color="#131d39"/></linearGradient><pattern id="p" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#5de6d4" stroke-opacity=".06"/></pattern></defs>
+<rect width="1440" height="420" rx="24" fill="url(#g)"/><rect width="1440" height="420" rx="24" fill="url(#p)"/>
+<text x="74" y="85" fill="#71e6cc" font-family="Arial,sans-serif" font-size="19" letter-spacing="7">GAMES BY SHIRSHA MITRA</text>
+<text x="70" y="205" fill="#f2f6ef" font-family="Arial,sans-serif" font-size="106" font-weight="900" letter-spacing="-6">SHIRSHA ARCADE</text>
+<text x="76" y="277" fill="#b0c2c8" font-family="Arial,sans-serif" font-size="32">Small worlds. Big play.</text>
+<text x="76" y="351" fill="#71e6cc" font-family="Arial,sans-serif" font-size="21">PLAY IN YOUR BROWSER  /  EXPLORE THE CODE  /  MAKE IT YOUR OWN</text>
+<path d="m1290 100 58 58-58 58-58-58z" fill="#c7f174"/><path d="m1290 244 29 29-29 29-29-29z" fill="#71e6cc"/>
+</svg>
